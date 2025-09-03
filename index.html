@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Портфолио веб-разработчика | Артюков Григорий</title>
+    <style>
+        /* Минимальные стили для базовой читабельности */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+        }
+        
+        a {
+            color: #000;
+            text-decoration: none;
+        }
+        
+        ul {
+            list-style: none;
+        }
+        
+        img {
+            max-width: 100%;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        
+        /* Стили для демонстрации структуры */
+        header, nav, section, article, aside, footer {
+            border: 1px solid #ddd;
+            margin-bottom: 20px;
+            padding: 20px;
+        }
+        
+        .flex {
+            display: flex;
+        }
+    </style>
+</head>
+<body>
+    <!-- Шапка сайта с логотипом и навигацией -->
+    <header class="container">
+        <h1>Артюков Григорий</h1>
+        <p>Веб-разработчик и дизайнер</p>
+    </header>
+
+    <!-- Основная навигация по сайту - семантический тег для навигационного меню -->
+    <nav class="container">
+        <ul class="flex">
+            <li><a href="#about">Обо мне</a></li>
+            <li><a href="#projects">Проекты</a></li>
+            <li><a href="#skills">Навыки</a></li>
+            <li><a href="#contact">Контакты</a></li>
+        </ul>
+    </nav>
+
+    <!-- Основное содержимое страницы -->
+    <main class="container">
+        <!-- Секция "Обо мне" - семантический тег для логической секции контента -->
+        <section id="about">
+            <h2>Обо мне</h2>
+            <!-- Статья внутри секции - семантический тег для независимого контента -->
+            <article>
+                <p>Привет! Я веб-разработчик с 5-летним опытом создания современных и отзывчивых веб-приложений.</p>
+                <p>Специализируюсь на фронтенд-разработке с использованием HTML, CSS, JavaScript и React.</p>
+            </article>
+        </section>
+
+        <!-- Секция с проектами -->
+        <section id="projects">
+            <h2>Мои проекты</h2>
+            <div class="projects-grid">
+                <!-- Каждый проект в своем article - семантический тег для независимого контента -->
+                <article class="project">
+                    <h3>Интернет-магазин электроники</h3>
+                    <p>Полнофункциональный интернет-магазин с корзиной покупок и системой оплаты.</p>
+                </article>
+
+                <article class="project">
+                    <h3>Корпоративный сайт для стартапа</h3>
+                    <p>Лендинг для технологического стартапа с анимациями и адаптивным дизайном.</p>
+                </article>
+
+                <article class="project">
+                    <h3>Приложение для учета задач</h3>
+                    <p>Веб-приложение для управления задачами с возможностью синхронизации между устройствами.</p>
+                </article>
+            </div>
+        </section>
+
+        <!-- Секция с навыками -->
+        <section id="skills">
+            <h2>Мои навыки</h2>
+            <article>
+                <h3>Технические навыки</h3>
+                <ul>
+                    <li>HTML5 и семантическая верстка</li>
+                    <li>CSS3 и препроцессоры (SASS/LESS)</li>
+                    <li>JavaScript (ES6+)</li>
+                    <li>React и Vue.js</li>
+                    <li>Адаптивный дизайн</li>
+                </ul>
+            </article>
+        </section>
+
+        <!-- Боковая панель с дополнительной информацией - семантический тег для периферийного контента -->
+        <aside>
+            <h3>Достижения</h3>
+            <p>Победитель конкурса "Лучший молодой разработчик 2023"</p>
+            <p>Автор статей в профессиональном журнале "Веб-разработка"</p>
+        </aside>
+    </main>
+
+    <!-- Секция с контактной информацией -->
+    <section id="contact" class="container">
+        <h2>Свяжитесь со мной</h2>
+        <!-- Семантический тег для контактной информации -->
+        <address>
+            <p>Email: <a href="mailto:example@mail.com">example@mail.com</a></p>
+            <p>Телефон: <a href="tel:+79991234567">+7 (999) 123-45-67</a></p>
+        </address>
+    </section>
+
+    <!-- Подвал сайта - семантический тег для нижней части страницы -->
+    <footer class="container">
+        <p>&copy; 2025 Артюков Григорий. Все права защищены.</p>
+    </footer>
+</body>
+</html>
